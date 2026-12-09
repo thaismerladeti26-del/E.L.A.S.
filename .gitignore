@@ -1,0 +1,35 @@
+
+# Dependências
+node_modules/
+vendor/
+
+# Expo e React Native
+.expo/
+.expo-shared/
+
+# Arquivos temporários
+*.log
+*.tmp
+.cache/
+
+# Compilação
+dist/
+build/
+coverage/
+android/.gradle/
+android/app/build/
+ios/Pods/
+
+# Configurações privadas
+.env
+.env.*
+!.env.example
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+node_modules
